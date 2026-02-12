@@ -1,0 +1,7 @@
+app:
+  name: ml_core
+  version: 1
+
+data:
+  input_path: sample.csv
+  output_path: artifact/output.csv
