@@ -1,3 +1,16 @@
 2026-02-11 17:59:50,694 | INFO | test_logger | This is a test log message from test_logger.py
 2026-02-11 18:34:04,203 | INFO | test_logger | This is a test log message from test_logger.py
 2026-02-11 18:59:26,637 | INFO | unit_test_logger | test message
+2026-02-12 13:47:11,194 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-12 13:47:11,224 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-12 13:47:11,248 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-12 13:47:11,365 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-12 14:02:14,739 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-12 14:02:14,742 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-12 14:02:14,745 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-12 14:02:14,752 | INFO | unit_test_logger | test message
+2026-02-12 14:03:04,370 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-12 14:03:04,379 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-12 14:03:04,385 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-12 14:03:04,395 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-12 14:03:04,404 | INFO | unit_test_logger | test message
