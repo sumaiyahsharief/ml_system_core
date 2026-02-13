@@ -58,3 +58,147 @@ AssertionError: assert 'John Doe' == 'Test'
   [92m+ John Doe[39;49;00m[90m[39;49;00m
 2026-02-12 15:04:56,363 | INFO | data_loaders | Found 2 images in artifacts/sample_images
 2026-02-12 15:04:56,366 | INFO | unit_test_logger | test message
+2026-02-13 15:08:31,911 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-13 15:08:31,925 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:08:31,937 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-13 15:08:31,946 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-13 15:09:23,249 | INFO | data_loaders | Loading CSV: artifacts/sample_data/bad.csv
+2026-02-13 15:09:44,324 | INFO | data_loaders | Loading CSV: artifacts/sample_data/bad.csv
+2026-02-13 15:10:58,960 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-13 15:10:58,962 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:10:58,970 | ERROR | schema | row 0 failed validation: 1 validation error for SampleRow
+value
+  Field required [type=missing, input_value={'id': 1, ' value': 10}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2026-02-13 15:10:58,970 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+value
+  Field required [type=missing, input_value={'id': 2, ' value': 20}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2026-02-13 15:10:58,970 | ERROR | schema | row 2 failed validation: 1 validation error for SampleRow
+value
+  Field required [type=missing, input_value={'id': 3, ' value': 33}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2026-02-13 15:10:58,971 | INFO | schema | valid rows=0 invalid rows=3
+2026-02-13 15:11:39,890 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-13 15:11:39,892 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:11:39,897 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-13 15:11:39,898 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-13 15:15:10,595 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-13 15:15:10,597 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:15:10,598 | ERROR | schema | row 0 failed validation: 1 validation error for SampleRow
+value
+  Field required [type=missing, input_value={'id': 1, ' value': 10}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2026-02-13 15:15:10,598 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+value
+  Field required [type=missing, input_value={'id': 2, ' value': 20}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2026-02-13 15:15:10,599 | ERROR | schema | row 2 failed validation: 1 validation error for SampleRow
+value
+  Field required [type=missing, input_value={'id': 3, ' value': 33}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2026-02-13 15:15:10,599 | INFO | schema | valid rows=0 invalid rows=3
+2026-02-13 15:22:06,034 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-13 15:22:06,036 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:22:06,038 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-13 15:22:06,041 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-13 15:22:06,044 | INFO | unit_test_logger | test message
+2026-02-13 15:22:06,059 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value=-1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:22:06,060 | INFO | schema | valid rows=1 invalid rows=1
+2026-02-13 15:22:06,062 | ERROR | schema | row 0 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value=-1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:22:06,062 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value=-2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:22:06,062 | INFO | schema | valid rows=0 invalid rows=2
+2026-02-13 15:32:51,751 | INFO | data_loaders | Loading CSV: artifacts/sample_data/bad.csv
+2026-02-13 15:32:51,763 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:35:33,901 | INFO | data_loaders | Loading CSV: artifacts/sample_data/bad.csv
+2026-02-13 15:35:33,903 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:40:10,303 | INFO | data_loaders | Loading CSV: artifacts/sample_data/bad.csv
+2026-02-13 15:40:10,305 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:40:10,314 | ERROR | schema | row 0 failed validation: 1 validation error for SampleRow
+value
+  Field required [type=missing, input_value={'id': '1', 'values': 10}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2026-02-13 15:40:10,314 | ERROR | schema | row 1 failed validation: 2 validation errors for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value='-2', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+value
+  Field required [type=missing, input_value={'id': '-2', 'values': 20}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2026-02-13 15:40:10,314 | ERROR | schema | row 2 failed validation: 2 validation errors for SampleRow
+id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='abc', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/int_parsing
+value
+  Field required [type=missing, input_value={'id': 'abc', 'values': 50}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing
+2026-02-13 15:40:10,315 | INFO | schema | valid rows=0 invalid rows=3
+2026-02-13 15:45:49,072 | INFO | data_loaders | Loading CSV: artifacts/sample_data/bad.csv
+2026-02-13 15:45:49,083 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:45:49,084 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value='-2', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:45:49,084 | ERROR | schema | row 2 failed validation: 1 validation error for SampleRow
+id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='abc', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/int_parsing
+2026-02-13 15:45:49,085 | INFO | schema | valid rows=1 invalid rows=2
+2026-02-13 15:52:04,320 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-13 15:52:04,322 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:52:04,324 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-13 15:52:04,327 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-13 15:52:04,330 | INFO | unit_test_logger | test message
+2026-02-13 15:52:04,347 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value=-1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:52:04,347 | INFO | schema | valid rows=1 invalid rows=1
+2026-02-13 15:52:04,349 | ERROR | schema | row 0 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value=-1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:52:04,349 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value=-2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:52:04,350 | INFO | schema | valid rows=0 invalid rows=2
+2026-02-13 15:56:25,577 | INFO | data_loaders | Loading CSV: artifacts/sample_data/bad.csv
+2026-02-13 15:56:25,580 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:56:25,580 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value='-2', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:56:25,581 | ERROR | schema | row 2 failed validation: 1 validation error for SampleRow
+id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='abc', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/int_parsing
+2026-02-13 15:56:25,581 | INFO | schema | valid rows=1 invalid rows=2
+2026-02-13 15:56:33,798 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-13 15:56:33,800 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-13 15:56:33,802 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-13 15:56:33,806 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-13 15:56:33,809 | INFO | unit_test_logger | test message
+2026-02-13 15:56:33,825 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value=-1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:56:33,825 | INFO | schema | valid rows=1 invalid rows=1
+2026-02-13 15:56:33,827 | ERROR | schema | row 0 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value=-1, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:56:33,827 | ERROR | schema | row 1 failed validation: 1 validation error for SampleRow
+id
+  Input should be greater than 0 [type=greater_than, input_value=-2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.12/v/greater_than
+2026-02-13 15:56:33,828 | INFO | schema | valid rows=0 invalid rows=2

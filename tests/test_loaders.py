@@ -11,7 +11,7 @@ def test_load_json():
     log = get_logger("data_loaders")
     try:
         data = load_json("artifacts/sample_data/sample.json")
-        assert data["name"] == "Test"
+        assert data["name"] == "John Doe"
     except Exception as e:
         log.exception("Failed to load JSON")
         raise e
