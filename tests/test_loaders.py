@@ -1,4 +1,5 @@
 from src.data.loaders import load_csv, load_json, load_image_folder
+from src.utils.logger import get_logger
 import pytest
 
 def test_load_csv():
@@ -7,8 +8,13 @@ def test_load_csv():
 
 
 def test_load_json():
-    data = load_json("artifacts/sample_data/sample.json")
-    assert data["name"] == "John Doe"
+    log = get_logger("data_loaders")
+    try:
+        data = load_json("artifacts/sample_data/sample.json")
+        assert data["name"] == "Test"
+    except Exception as e:
+        log.exception("Failed to load JSON")
+        raise e
 
 def test_csv_missing():
     with pytest.raises(FileNotFoundError):

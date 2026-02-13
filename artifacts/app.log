@@ -14,3 +14,47 @@
 2026-02-12 14:03:04,385 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
 2026-02-12 14:03:04,395 | INFO | data_loaders | Found 2 images in artifacts/sample_images
 2026-02-12 14:03:04,404 | INFO | unit_test_logger | test message
+2026-02-12 14:34:00,207 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-12 14:34:00,212 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-12 14:34:00,215 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-12 14:34:00,542 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-12 14:34:00,549 | INFO | unit_test_logger | test message
+2026-02-12 14:45:06,768 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-12 14:45:06,775 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-12 14:45:06,777 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-12 14:45:07,004 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-12 14:45:07,008 | INFO | unit_test_logger | test message
+2026-02-12 14:46:03,224 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-12 14:46:03,235 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-12 14:46:03,243 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-12 14:46:03,712 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-12 14:46:03,719 | INFO | unit_test_logger | test message
+2026-02-12 14:50:44,489 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-12 14:50:44,497 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-12 14:50:44,504 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-12 14:50:44,838 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-12 14:50:44,842 | INFO | unit_test_logger | test message
+2026-02-12 14:54:10,847 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-12 14:54:10,851 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-12 14:54:10,853 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-12 14:54:11,041 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-12 14:54:11,045 | INFO | unit_test_logger | test message
+2026-02-12 14:55:59,436 | ERROR | test | division failed
+Traceback (most recent call last):
+  File "C:\ml_ai_transition\ml_system_core\scripts\test_error_log.py", line 6, in <module>
+    1 / 0
+    ~~^~~
+ZeroDivisionError: division by zero
+2026-02-12 15:04:56,206 | INFO | data_loaders | Loading CSV: artifacts/sample_data/sample.csv
+2026-02-12 15:04:56,209 | INFO | data_loaders | Loaded CSV shape=(3, 2)
+2026-02-12 15:04:56,211 | INFO | data_loaders | Loading JSON: artifacts/sample_data/sample.json
+2026-02-12 15:04:56,214 | ERROR | data_loaders | Failed to load JSON
+Traceback (most recent call last):
+  File "C:\ml_ai_transition\ml_system_core\tests\test_loaders.py", line 14, in test_load_json
+    assert data["name"] == "Test"
+AssertionError: assert 'John Doe' == 'Test'
+  
+  [0m[91m- Test[39;49;00m[90m[39;49;00m
+  [92m+ John Doe[39;49;00m[90m[39;49;00m
+2026-02-12 15:04:56,363 | INFO | data_loaders | Found 2 images in artifacts/sample_images
+2026-02-12 15:04:56,366 | INFO | unit_test_logger | test message
